@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "id": "2",
+      "name": "Asad khan",
+      "userName": "asad",
+      "email": "asadkhan@gmail.com",
+      "age": "20"
+    },
+    {
+      "name": "Aman",
+      "userName": "aman",
+      "email": "aman@gmail.com",
+      "age": 25,
+      "id": "3"
+    },
+    {
+      "name": "Aliraza",
+      "userName": "ali",
+      "email": "ali1122@gmail.com",
+      "age": 24,
+      "id": "D4rMMnlY4FI"
+    },
+    {
+      "name": "Arif",
+      "userName": "arif",
+      "email": "arif123@gmail.com",
+      "age": 43,
+      "id": "ODAj1NHKMgc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
